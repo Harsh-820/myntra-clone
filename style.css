@@ -1,0 +1,303 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: #282c3f;
+}
+
+/* Navbar */
+
+.navbar {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #ff3f6c;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.nav-links li {
+    cursor: pointer;
+}
+
+.nav-links li:hover {
+    color: #ff3f6c;
+}
+
+.search input {
+    width: 280px;
+    padding: 12px;
+    border: none;
+    background: #f5f5f6;
+    border-radius: 5px;
+    outline: none;
+}
+
+.nav-icons {
+    display: flex;
+    gap: 20px;
+    text-align: center;
+    font-size: 20px;
+}
+
+.nav-icons div {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.nav-icons span {
+    font-size: 11px;
+}
+
+/* Banner */
+
+.banner {
+    margin-top: 30px;
+    padding: 20px;
+}
+
+.banner img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+/* Deals */
+
+.deals, .categories, .products {
+    padding: 45px 5%;
+}
+
+h1 {
+    font-size: 27px;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.deal-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.deal-card {
+    background: #fff0f4;
+    padding: 30px;
+    width: 25%;
+    text-align: center;
+    border-radius: 10px;
+    font-size: 35px;
+}
+
+.deal-card h3 {
+    font-size: 20px;
+    color: #ff3f6c;
+    margin: 10px;
+}
+
+.deal-card p {
+    font-size: 14px;
+}
+
+/* Categories */
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+}
+
+.category {
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    padding-bottom: 15px;
+}
+
+.category img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.category h3 {
+    font-size: 15px;
+    margin-top: 12px;
+}
+
+/* Products */
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding-bottom: 15px;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    font-size: 15px;
+    margin: 12px 10px;
+}
+
+.product-card p {
+    margin: 0 10px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.product-card del {
+    color: gray;
+    font-weight: normal;
+}
+
+.product-card span {
+    color: #ff905a;
+    font-size: 12px;
+}
+
+/* Footer */
+
+footer {
+    background: #fafbfc;
+    padding: 45px 8% 15px;
+    margin-top: 40px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.footer-container h3 {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.footer-container p {
+    font-size: 13px;
+    color: #696b79;
+    margin-bottom: 12px;
+    cursor: pointer;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #ddd;
+    margin-top: 35px;
+    padding-top: 20px;
+    font-size: 13px;
+    color: gray;
+}
+
+/* Responsive Design */
+
+@media(max-width: 1000px) {
+    .nav-links {
+        gap: 10px;
+    }
+
+    .search input {
+        width: 180px;
+    }
+
+    .category-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .product-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media(max-width: 650px) {
+    .navbar {
+        height: auto;
+        padding: 15px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        order: 3;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .search input {
+        width: 100%;
+    }
+
+    .search {
+        width: 100%;
+        order: 4;
+    }
+
+    .nav-icons {
+        gap: 12px;
+    }
+
+    .banner img {
+        height: 180px;
+    }
+
+    .deal-container {
+        flex-wrap: wrap;
+    }
+
+    .deal-card {
+        width: 45%;
+    }
+
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+}
